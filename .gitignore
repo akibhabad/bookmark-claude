@@ -1,0 +1,11 @@
+# Local runtime secrets & logs (never commit)
+.bridge_token
+*.log
+
+# Local test fixtures
+sample-tests/
+
+# Python / macOS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store

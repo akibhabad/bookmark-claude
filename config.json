@@ -1,0 +1,17 @@
+{
+  "model": "claude-sonnet-5-5",
+  "max_tokens": 2500,
+  "format_mode": "structured",
+  "slots": 10,
+  "max_key_chars_per_bookmark": 14,
+  "max_text_chars_per_bookmark": 15,
+  "key_group_size": 0,
+  "prefix_blanks": "none",
+  "clear_unused_slots": true,
+  "empty_slot_text": "",
+  "show_loading_indicator": true,
+  "loading_text": "...",
+  "copy_to_clipboard": false,
+  "port": 47821,
+  "keychain_service": "anthropic_api_key"
+}
